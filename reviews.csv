@@ -1,0 +1,501 @@
+review_id,product,review,sentiment,date
+1,Headphones,"Terrible product, broke after one day of use.",negative,2025-09-05
+2,Laptop,"Best purchase I've made this year, works perfectly.",positive,2025-11-17
+3,Laptop,"Broken on arrival, very poor packaging.",negative,2025-08-27
+4,Laptop,"Terrible product, broke after one day of use.",negative,2025-06-29
+5,Monitor,Outstanding customer service and great product.,positive,2026-03-11
+6,Phone,"Broken on arrival, very poor packaging.",negative,2025-09-02
+7,Keyboard,"Broken on arrival, very poor packaging.",negative,2025-12-27
+8,Headphones,"Love this product, works exactly as described.",positive,2025-11-03
+9,Phone,"Product is okay, nothing special about it.",neutral,2025-12-10
+10,Headphones,"Product stopped working after a week, very frustrated.",negative,2025-12-13
+11,Laptop,"Fantastic product, will definitely buy again.",positive,2025-09-25
+12,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2026-03-22
+13,Headphones,"Standard product, does the job adequately.",neutral,2025-10-11
+14,Monitor,"Acceptable quality, would consider buying again.",neutral,2025-09-17
+15,Laptop,"Great value for money, highly satisfied.",positive,2026-01-16
+16,Headphones,"Scam product, not worth a single penny.",negative,2025-09-01
+17,Laptop,"Very disappointed, does not work as advertised.",negative,2025-09-14
+18,Laptop,"Awful customer service, never buying again.",negative,2026-01-25
+19,Keyboard,"Average quality, does what it says.",neutral,2025-10-03
+20,Phone,"Fantastic product, will definitely buy again.",positive,2026-01-14
+21,Headphones,Outstanding customer service and great product.,positive,2026-03-23
+22,Monitor,"Very disappointed, does not work as advertised.",negative,2026-01-17
+23,Phone,"Broken on arrival, very poor packaging.",negative,2026-02-07
+24,Headphones,"Great value for money, highly satisfied.",positive,2026-03-06
+25,Phone,"Product is fine, instructions could be clearer.",neutral,2025-06-25
+26,Phone,"Terrible product, broke after one day of use.",negative,2026-03-18
+27,Keyboard,"Meets basic expectations, nothing more.",neutral,2025-12-08
+28,Monitor,Outstanding customer service and great product.,positive,2025-12-23
+29,Phone,"Meets basic expectations, nothing more.",neutral,2025-07-25
+30,Keyboard,"Completely useless, nothing like the description.",negative,2025-10-31
+31,Phone,"Best purchase I've made this year, works perfectly.",positive,2025-08-28
+32,Headphones,"Broken on arrival, very poor packaging.",negative,2026-05-28
+33,Monitor,"Completely useless, nothing like the description.",negative,2026-03-28
+34,Phone,Outstanding customer service and great product.,positive,2026-03-09
+35,Laptop,"Very disappointed, does not work as advertised.",negative,2025-07-01
+36,Phone,Decent product but expected better for the price.,neutral,2025-09-18
+37,Monitor,"Completely useless, nothing like the description.",negative,2025-08-20
+38,Monitor,"Great value for money, highly satisfied.",positive,2025-07-14
+39,Headphones,"Product is fine, instructions could be clearer.",neutral,2025-07-17
+40,Laptop,"Product is okay, nothing special about it.",neutral,2026-06-03
+41,Headphones,"Broken on arrival, very poor packaging.",negative,2026-02-06
+42,Laptop,"Product stopped working after a week, very frustrated.",negative,2025-11-21
+43,Keyboard,"Best purchase I've made this year, works perfectly.",positive,2025-12-12
+44,Monitor,"Very happy with my purchase, exceeded expectations.",positive,2025-07-30
+45,Laptop,"Broken on arrival, very poor packaging.",negative,2025-09-18
+46,Monitor,"Not bad, not great, just an average product.",neutral,2025-06-27
+47,Headphones,"Worst purchase ever, complete waste of money.",negative,2025-06-25
+48,Monitor,"Broken on arrival, very poor packaging.",negative,2026-02-24
+49,Headphones,"Standard product, does the job adequately.",neutral,2025-12-28
+50,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2025-09-17
+51,Phone,"Not bad, not great, just an average product.",neutral,2025-12-07
+52,Laptop,"Love this product, works exactly as described.",positive,2025-09-15
+53,Laptop,"Perfect, exactly what I was looking for.",positive,2025-12-14
+54,Phone,"Product is fine, instructions could be clearer.",neutral,2025-09-30
+55,Monitor,"Perfect, exactly what I was looking for.",positive,2026-04-09
+56,Monitor,"Incredible quality, arrived quickly and well packaged.",positive,2025-09-18
+57,Monitor,Outstanding customer service and great product.,positive,2026-05-03
+58,Headphones,"Poor quality, arrived damaged and unusable.",negative,2026-03-18
+59,Keyboard,"Fantastic product, will definitely buy again.",positive,2026-06-08
+60,Laptop,"Acceptable quality, would consider buying again.",neutral,2025-10-12
+61,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2026-06-05
+62,Phone,"Incredible quality, arrived quickly and well packaged.",positive,2026-04-11
+63,Laptop,"Terrible product, broke after one day of use.",negative,2025-11-13
+64,Phone,"Terrible product, broke after one day of use.",negative,2025-11-09
+65,Headphones,"This product is absolutely amazing, I love it!",positive,2025-11-14
+66,Headphones,Outstanding customer service and great product.,positive,2025-11-11
+67,Monitor,"Poor quality, arrived damaged and unusable.",negative,2026-06-09
+68,Monitor,"Love this product, works exactly as described.",positive,2026-01-07
+69,Keyboard,"Perfect, exactly what I was looking for.",positive,2026-02-27
+70,Keyboard,"Excellent quality, fast delivery, highly recommend.",positive,2025-10-19
+71,Keyboard,"Great value for money, highly satisfied.",positive,2025-07-04
+72,Laptop,"Product is okay, nothing special about it.",neutral,2025-10-13
+73,Laptop,"Fantastic product, will definitely buy again.",positive,2025-08-18
+74,Monitor,Outstanding customer service and great product.,positive,2026-01-07
+75,Phone,"Great value for money, highly satisfied.",positive,2025-11-15
+76,Laptop,Outstanding customer service and great product.,positive,2025-12-11
+77,Laptop,"Incredible quality, arrived quickly and well packaged.",positive,2025-08-16
+78,Laptop,"Incredible quality, arrived quickly and well packaged.",positive,2026-03-28
+79,Phone,"It works fine, shipping was a bit slow.",neutral,2026-04-22
+80,Phone,"Perfect, exactly what I was looking for.",positive,2026-02-13
+81,Phone,"Product is okay, nothing special about it.",neutral,2025-06-16
+82,Headphones,"Great value for money, highly satisfied.",positive,2025-12-22
+83,Headphones,"Acceptable quality, would consider buying again.",neutral,2025-11-14
+84,Keyboard,"Incredible quality, arrived quickly and well packaged.",positive,2025-10-03
+85,Phone,"Very happy with my purchase, exceeded expectations.",positive,2025-12-02
+86,Monitor,"Standard product, does the job adequately.",neutral,2026-04-12
+87,Laptop,"Fantastic product, will definitely buy again.",positive,2026-01-19
+88,Monitor,"Perfect, exactly what I was looking for.",positive,2025-10-01
+89,Phone,"Product is fine, instructions could be clearer.",neutral,2025-08-11
+90,Laptop,"Incredible quality, arrived quickly and well packaged.",positive,2026-05-19
+91,Monitor,"Average quality, does what it says.",neutral,2025-11-22
+92,Keyboard,Outstanding customer service and great product.,positive,2025-08-19
+93,Phone,"Love this product, works exactly as described.",positive,2026-05-12
+94,Monitor,"Terrible product, broke after one day of use.",negative,2025-12-26
+95,Monitor,"Love this product, works exactly as described.",positive,2025-12-25
+96,Phone,"Awful customer service, never buying again.",negative,2026-04-21
+97,Phone,"Product stopped working after a week, very frustrated.",negative,2025-10-26
+98,Headphones,"Best purchase I've made this year, works perfectly.",positive,2026-04-11
+99,Laptop,"Excellent quality, fast delivery, highly recommend.",positive,2026-03-29
+100,Laptop,"Love this product, works exactly as described.",positive,2025-07-29
+101,Monitor,Outstanding customer service and great product.,positive,2025-12-06
+102,Laptop,"Fantastic product, will definitely buy again.",positive,2026-03-30
+103,Headphones,"Meets basic expectations, nothing more.",neutral,2025-08-29
+104,Headphones,"Incredible quality, arrived quickly and well packaged.",positive,2025-12-24
+105,Laptop,"Broken on arrival, very poor packaging.",negative,2025-07-15
+106,Headphones,"Broken on arrival, very poor packaging.",negative,2025-08-11
+107,Phone,"Average quality, does what it says.",neutral,2025-10-01
+108,Monitor,"Excellent quality, fast delivery, highly recommend.",positive,2026-03-26
+109,Monitor,"Very happy with my purchase, exceeded expectations.",positive,2026-02-15
+110,Phone,"Fantastic product, will definitely buy again.",positive,2026-03-24
+111,Monitor,"Awful customer service, never buying again.",negative,2025-07-22
+112,Laptop,"This product is absolutely amazing, I love it!",positive,2025-10-21
+113,Laptop,"Awful customer service, never buying again.",negative,2026-06-11
+114,Headphones,"Best purchase I've made this year, works perfectly.",positive,2025-08-24
+115,Monitor,"Perfect, exactly what I was looking for.",positive,2026-05-01
+116,Laptop,"Broken on arrival, very poor packaging.",negative,2026-01-03
+117,Monitor,"Best purchase I've made this year, works perfectly.",positive,2025-08-20
+118,Monitor,"Fantastic product, will definitely buy again.",positive,2026-02-27
+119,Phone,"Completely useless, nothing like the description.",negative,2026-04-17
+120,Laptop,"Fantastic product, will definitely buy again.",positive,2026-04-18
+121,Phone,"It works fine, shipping was a bit slow.",neutral,2025-10-30
+122,Monitor,"Product stopped working after a week, very frustrated.",negative,2026-06-03
+123,Monitor,"Works as described, delivery was on time.",neutral,2026-01-06
+124,Phone,"Poor quality, arrived damaged and unusable.",negative,2026-05-29
+125,Keyboard,Decent product but expected better for the price.,neutral,2025-06-24
+126,Keyboard,"Fantastic product, will definitely buy again.",positive,2025-10-06
+127,Headphones,"It works fine, shipping was a bit slow.",neutral,2025-07-21
+128,Keyboard,"Excellent quality, fast delivery, highly recommend.",positive,2025-06-12
+129,Phone,"Acceptable quality, would consider buying again.",neutral,2026-05-08
+130,Headphones,"Perfect, exactly what I was looking for.",positive,2025-10-24
+131,Phone,Outstanding customer service and great product.,positive,2025-08-15
+132,Keyboard,Outstanding customer service and great product.,positive,2025-07-25
+133,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2025-08-10
+134,Keyboard,"Incredible quality, arrived quickly and well packaged.",positive,2025-09-19
+135,Headphones,"Broken on arrival, very poor packaging.",negative,2026-02-20
+136,Headphones,"Average quality, does what it says.",neutral,2026-04-13
+137,Laptop,"Very happy with my purchase, exceeded expectations.",positive,2026-05-15
+138,Headphones,"Great value for money, highly satisfied.",positive,2025-12-24
+139,Keyboard,"Product stopped working after a week, very frustrated.",negative,2025-07-25
+140,Laptop,"Broken on arrival, very poor packaging.",negative,2025-10-04
+141,Phone,"Love this product, works exactly as described.",positive,2026-04-05
+142,Laptop,"Great value for money, highly satisfied.",positive,2025-07-03
+143,Phone,"Broken on arrival, very poor packaging.",negative,2025-10-17
+144,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2026-02-06
+145,Headphones,"Very disappointed, does not work as advertised.",negative,2026-03-10
+146,Headphones,"Completely useless, nothing like the description.",negative,2025-06-19
+147,Monitor,"Very happy with my purchase, exceeded expectations.",positive,2025-10-07
+148,Keyboard,"Great value for money, highly satisfied.",positive,2026-06-01
+149,Monitor,"Worst purchase ever, complete waste of money.",negative,2026-01-06
+150,Monitor,"Completely useless, nothing like the description.",negative,2025-07-07
+151,Headphones,"Not bad, not great, just an average product.",neutral,2025-07-29
+152,Monitor,"Love this product, works exactly as described.",positive,2025-07-23
+153,Keyboard,"Horrible experience, do not recommend to anyone.",negative,2026-05-02
+154,Monitor,Outstanding customer service and great product.,positive,2026-02-23
+155,Laptop,"Best purchase I've made this year, works perfectly.",positive,2026-04-14
+156,Headphones,"Love this product, works exactly as described.",positive,2025-10-09
+157,Headphones,Outstanding customer service and great product.,positive,2025-11-04
+158,Phone,Outstanding customer service and great product.,positive,2025-12-24
+159,Keyboard,Outstanding customer service and great product.,positive,2025-11-01
+160,Keyboard,"Very disappointed, does not work as advertised.",negative,2025-08-31
+161,Phone,"Love this product, works exactly as described.",positive,2025-09-07
+162,Keyboard,"Completely useless, nothing like the description.",negative,2025-12-17
+163,Laptop,"Best purchase I've made this year, works perfectly.",positive,2026-01-13
+164,Keyboard,"Average quality, does what it says.",neutral,2026-05-06
+165,Keyboard,"Incredible quality, arrived quickly and well packaged.",positive,2026-04-22
+166,Laptop,Outstanding customer service and great product.,positive,2025-11-06
+167,Monitor,"Perfect, exactly what I was looking for.",positive,2026-03-28
+168,Headphones,"Standard product, does the job adequately.",neutral,2026-02-04
+169,Monitor,"Acceptable quality, would consider buying again.",neutral,2025-08-23
+170,Keyboard,"Product is fine, instructions could be clearer.",neutral,2025-10-30
+171,Keyboard,"Product is fine, instructions could be clearer.",neutral,2025-07-12
+172,Keyboard,"Acceptable quality, would consider buying again.",neutral,2025-12-08
+173,Headphones,Outstanding customer service and great product.,positive,2026-05-14
+174,Keyboard,"Broken on arrival, very poor packaging.",negative,2026-06-01
+175,Keyboard,"Awful customer service, never buying again.",negative,2025-07-09
+176,Phone,"Very happy with my purchase, exceeded expectations.",positive,2025-07-06
+177,Monitor,"Fantastic product, will definitely buy again.",positive,2026-05-01
+178,Phone,"Best purchase I've made this year, works perfectly.",positive,2026-04-25
+179,Phone,"Best purchase I've made this year, works perfectly.",positive,2025-07-14
+180,Headphones,"Great value for money, highly satisfied.",positive,2026-02-21
+181,Laptop,"Completely useless, nothing like the description.",negative,2026-05-25
+182,Keyboard,"Great value for money, highly satisfied.",positive,2026-05-01
+183,Laptop,"Standard product, does the job adequately.",neutral,2026-05-12
+184,Keyboard,"Standard product, does the job adequately.",neutral,2025-12-05
+185,Headphones,"Fantastic product, will definitely buy again.",positive,2026-04-14
+186,Monitor,"Completely useless, nothing like the description.",negative,2026-03-08
+187,Monitor,"Broken on arrival, very poor packaging.",negative,2026-06-03
+188,Phone,"Acceptable quality, would consider buying again.",neutral,2026-01-20
+189,Laptop,"Perfect, exactly what I was looking for.",positive,2026-05-26
+190,Phone,"Great value for money, highly satisfied.",positive,2025-11-19
+191,Monitor,Decent product but expected better for the price.,neutral,2025-09-29
+192,Monitor,"Completely useless, nothing like the description.",negative,2026-04-24
+193,Laptop,"Terrible product, broke after one day of use.",negative,2026-01-06
+194,Keyboard,"Worst purchase ever, complete waste of money.",negative,2025-08-30
+195,Keyboard,"Very happy with my purchase, exceeded expectations.",positive,2026-02-03
+196,Headphones,"Perfect, exactly what I was looking for.",positive,2025-06-24
+197,Headphones,"Great value for money, highly satisfied.",positive,2026-05-30
+198,Headphones,"Completely useless, nothing like the description.",negative,2026-05-01
+199,Laptop,"Acceptable quality, would consider buying again.",neutral,2025-07-25
+200,Headphones,"Terrible product, broke after one day of use.",negative,2025-12-06
+201,Laptop,"Excellent quality, fast delivery, highly recommend.",positive,2025-11-09
+202,Phone,"Poor quality, arrived damaged and unusable.",negative,2025-08-01
+203,Phone,"Standard product, does the job adequately.",neutral,2025-12-10
+204,Laptop,"Perfect, exactly what I was looking for.",positive,2026-03-01
+205,Keyboard,"Poor quality, arrived damaged and unusable.",negative,2025-07-04
+206,Phone,"Product stopped working after a week, very frustrated.",negative,2025-08-26
+207,Phone,"Very disappointed, does not work as advertised.",negative,2025-12-31
+208,Monitor,"Average quality, does what it says.",neutral,2025-11-02
+209,Monitor,"Very happy with my purchase, exceeded expectations.",positive,2025-07-11
+210,Keyboard,"Completely useless, nothing like the description.",negative,2026-05-29
+211,Laptop,"It works fine, shipping was a bit slow.",neutral,2026-02-02
+212,Laptop,"Poor quality, arrived damaged and unusable.",negative,2026-02-18
+213,Monitor,"Awful customer service, never buying again.",negative,2026-05-29
+214,Laptop,"Standard product, does the job adequately.",neutral,2025-09-02
+215,Headphones,"Great value for money, highly satisfied.",positive,2025-08-28
+216,Laptop,"Fantastic product, will definitely buy again.",positive,2026-04-01
+217,Laptop,"Acceptable quality, would consider buying again.",neutral,2026-05-25
+218,Keyboard,"Fantastic product, will definitely buy again.",positive,2025-08-27
+219,Phone,"Completely useless, nothing like the description.",negative,2026-02-07
+220,Monitor,"Awful customer service, never buying again.",negative,2025-11-26
+221,Keyboard,"Product is fine, instructions could be clearer.",neutral,2026-01-29
+222,Headphones,"Love this product, works exactly as described.",positive,2026-02-08
+223,Laptop,Outstanding customer service and great product.,positive,2025-07-28
+224,Phone,"Perfect, exactly what I was looking for.",positive,2025-07-23
+225,Monitor,"Scam product, not worth a single penny.",negative,2026-04-12
+226,Laptop,"Product stopped working after a week, very frustrated.",negative,2025-10-29
+227,Phone,"Fantastic product, will definitely buy again.",positive,2025-07-02
+228,Headphones,"Fantastic product, will definitely buy again.",positive,2025-11-18
+229,Headphones,"Love this product, works exactly as described.",positive,2025-06-14
+230,Phone,"Broken on arrival, very poor packaging.",negative,2026-04-13
+231,Keyboard,"Great value for money, highly satisfied.",positive,2025-09-10
+232,Keyboard,"Poor quality, arrived damaged and unusable.",negative,2025-07-03
+233,Keyboard,"Horrible experience, do not recommend to anyone.",negative,2025-10-23
+234,Headphones,"Very disappointed, does not work as advertised.",negative,2025-12-03
+235,Headphones,Outstanding customer service and great product.,positive,2025-07-03
+236,Keyboard,"Product stopped working after a week, very frustrated.",negative,2025-11-11
+237,Keyboard,"Product stopped working after a week, very frustrated.",negative,2025-11-20
+238,Headphones,"Product is fine, instructions could be clearer.",neutral,2026-03-10
+239,Headphones,"Perfect, exactly what I was looking for.",positive,2025-06-16
+240,Laptop,Outstanding customer service and great product.,positive,2025-11-25
+241,Laptop,"Product stopped working after a week, very frustrated.",negative,2025-07-09
+242,Phone,"Worst purchase ever, complete waste of money.",negative,2025-06-25
+243,Headphones,"Perfect, exactly what I was looking for.",positive,2026-02-02
+244,Monitor,"Broken on arrival, very poor packaging.",negative,2025-09-06
+245,Phone,"Excellent quality, fast delivery, highly recommend.",positive,2026-03-20
+246,Phone,"Fantastic product, will definitely buy again.",positive,2026-03-11
+247,Phone,"Incredible quality, arrived quickly and well packaged.",positive,2026-05-16
+248,Monitor,"This product is absolutely amazing, I love it!",positive,2025-06-17
+249,Keyboard,"Best purchase I've made this year, works perfectly.",positive,2026-04-30
+250,Monitor,"This product is absolutely amazing, I love it!",positive,2025-07-06
+251,Keyboard,"Perfect, exactly what I was looking for.",positive,2026-04-11
+252,Headphones,"This product is absolutely amazing, I love it!",positive,2026-05-27
+253,Laptop,"Acceptable quality, would consider buying again.",neutral,2025-09-29
+254,Keyboard,"Works as described, delivery was on time.",neutral,2025-08-15
+255,Phone,"This product is absolutely amazing, I love it!",positive,2025-09-06
+256,Headphones,"Love this product, works exactly as described.",positive,2026-06-11
+257,Laptop,Outstanding customer service and great product.,positive,2026-03-22
+258,Monitor,"Completely useless, nothing like the description.",negative,2025-09-06
+259,Phone,"Scam product, not worth a single penny.",negative,2025-07-15
+260,Keyboard,"Completely useless, nothing like the description.",negative,2026-05-10
+261,Monitor,"Not bad, not great, just an average product.",neutral,2025-09-24
+262,Monitor,"Not bad, not great, just an average product.",neutral,2025-09-28
+263,Laptop,"Scam product, not worth a single penny.",negative,2025-07-15
+264,Phone,"It works fine, shipping was a bit slow.",neutral,2026-01-01
+265,Phone,"Excellent quality, fast delivery, highly recommend.",positive,2025-09-05
+266,Laptop,"Incredible quality, arrived quickly and well packaged.",positive,2025-11-05
+267,Keyboard,"Great value for money, highly satisfied.",positive,2026-05-06
+268,Headphones,"Horrible experience, do not recommend to anyone.",negative,2026-01-26
+269,Headphones,"Very happy with my purchase, exceeded expectations.",positive,2026-02-01
+270,Laptop,"Horrible experience, do not recommend to anyone.",negative,2025-11-26
+271,Monitor,"Awful customer service, never buying again.",negative,2025-11-24
+272,Keyboard,"Poor quality, arrived damaged and unusable.",negative,2026-04-06
+273,Phone,Outstanding customer service and great product.,positive,2025-11-26
+274,Laptop,Decent product but expected better for the price.,neutral,2025-08-17
+275,Monitor,"Very happy with my purchase, exceeded expectations.",positive,2026-04-26
+276,Headphones,"Scam product, not worth a single penny.",negative,2025-12-06
+277,Headphones,"Perfect, exactly what I was looking for.",positive,2025-10-05
+278,Monitor,"Awful customer service, never buying again.",negative,2026-06-05
+279,Laptop,"Horrible experience, do not recommend to anyone.",negative,2026-05-19
+280,Headphones,"Completely useless, nothing like the description.",negative,2025-07-19
+281,Laptop,"Terrible product, broke after one day of use.",negative,2025-08-11
+282,Monitor,"Love this product, works exactly as described.",positive,2025-07-13
+283,Monitor,"Not bad, not great, just an average product.",neutral,2025-09-23
+284,Keyboard,"Best purchase I've made this year, works perfectly.",positive,2025-09-08
+285,Headphones,"Horrible experience, do not recommend to anyone.",negative,2026-01-08
+286,Keyboard,"Love this product, works exactly as described.",positive,2025-10-09
+287,Laptop,"Horrible experience, do not recommend to anyone.",negative,2025-09-08
+288,Headphones,"Great value for money, highly satisfied.",positive,2026-04-25
+289,Phone,"Excellent quality, fast delivery, highly recommend.",positive,2026-02-21
+290,Headphones,"Perfect, exactly what I was looking for.",positive,2026-01-19
+291,Monitor,"Completely useless, nothing like the description.",negative,2025-10-02
+292,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2026-05-20
+293,Keyboard,"Excellent quality, fast delivery, highly recommend.",positive,2025-09-06
+294,Monitor,"Product is okay, nothing special about it.",neutral,2025-08-11
+295,Phone,"This product is absolutely amazing, I love it!",positive,2026-02-11
+296,Keyboard,"Scam product, not worth a single penny.",negative,2026-04-06
+297,Phone,"Terrible product, broke after one day of use.",negative,2025-08-20
+298,Headphones,"Best purchase I've made this year, works perfectly.",positive,2026-05-21
+299,Laptop,"Perfect, exactly what I was looking for.",positive,2025-07-24
+300,Phone,"Love this product, works exactly as described.",positive,2025-10-25
+301,Monitor,"Awful customer service, never buying again.",negative,2026-01-22
+302,Laptop,"Great value for money, highly satisfied.",positive,2025-11-27
+303,Keyboard,"Excellent quality, fast delivery, highly recommend.",positive,2025-09-07
+304,Keyboard,Decent product but expected better for the price.,neutral,2025-08-19
+305,Monitor,"Not bad, not great, just an average product.",neutral,2025-12-27
+306,Keyboard,"Completely useless, nothing like the description.",negative,2026-05-19
+307,Keyboard,"It works fine, shipping was a bit slow.",neutral,2026-03-08
+308,Phone,"Completely useless, nothing like the description.",negative,2025-11-28
+309,Phone,"Product is fine, instructions could be clearer.",neutral,2026-02-15
+310,Keyboard,"Not bad, not great, just an average product.",neutral,2025-10-25
+311,Headphones,"Incredible quality, arrived quickly and well packaged.",positive,2025-06-24
+312,Headphones,"Not bad, not great, just an average product.",neutral,2025-09-18
+313,Keyboard,"Standard product, does the job adequately.",neutral,2026-03-07
+314,Monitor,"Acceptable quality, would consider buying again.",neutral,2025-12-08
+315,Monitor,"Fantastic product, will definitely buy again.",positive,2025-12-26
+316,Keyboard,"Completely useless, nothing like the description.",negative,2025-07-07
+317,Phone,"It works fine, shipping was a bit slow.",neutral,2025-10-05
+318,Keyboard,"Poor quality, arrived damaged and unusable.",negative,2026-01-22
+319,Keyboard,"Perfect, exactly what I was looking for.",positive,2025-09-29
+320,Keyboard,"Best purchase I've made this year, works perfectly.",positive,2026-05-12
+321,Monitor,Decent product but expected better for the price.,neutral,2025-10-28
+322,Laptop,"Meets basic expectations, nothing more.",neutral,2026-01-14
+323,Laptop,"Acceptable quality, would consider buying again.",neutral,2026-04-11
+324,Laptop,"Horrible experience, do not recommend to anyone.",negative,2026-01-13
+325,Phone,"Completely useless, nothing like the description.",negative,2025-07-20
+326,Headphones,"Very happy with my purchase, exceeded expectations.",positive,2025-08-10
+327,Laptop,"Completely useless, nothing like the description.",negative,2026-02-21
+328,Keyboard,"Product is fine, instructions could be clearer.",neutral,2026-04-06
+329,Monitor,"Acceptable quality, would consider buying again.",neutral,2025-12-21
+330,Phone,"Excellent quality, fast delivery, highly recommend.",positive,2025-08-31
+331,Phone,"Awful customer service, never buying again.",negative,2025-11-24
+332,Laptop,"Completely useless, nothing like the description.",negative,2025-10-28
+333,Keyboard,"Very disappointed, does not work as advertised.",negative,2026-02-21
+334,Laptop,"Very happy with my purchase, exceeded expectations.",positive,2025-12-06
+335,Headphones,"This product is absolutely amazing, I love it!",positive,2026-05-13
+336,Phone,"Great value for money, highly satisfied.",positive,2025-09-02
+337,Monitor,"Great value for money, highly satisfied.",positive,2026-01-20
+338,Phone,"Worst purchase ever, complete waste of money.",negative,2025-08-01
+339,Keyboard,"Love this product, works exactly as described.",positive,2026-03-05
+340,Keyboard,"Poor quality, arrived damaged and unusable.",negative,2026-04-24
+341,Phone,Decent product but expected better for the price.,neutral,2026-05-23
+342,Keyboard,"Very happy with my purchase, exceeded expectations.",positive,2025-09-11
+343,Keyboard,"This product is absolutely amazing, I love it!",positive,2026-02-18
+344,Phone,"Product is fine, instructions could be clearer.",neutral,2026-04-07
+345,Monitor,"Fantastic product, will definitely buy again.",positive,2026-05-08
+346,Headphones,"Great value for money, highly satisfied.",positive,2026-04-09
+347,Phone,"Very happy with my purchase, exceeded expectations.",positive,2026-01-02
+348,Laptop,"Acceptable quality, would consider buying again.",neutral,2025-07-14
+349,Headphones,"Love this product, works exactly as described.",positive,2026-04-01
+350,Laptop,"Awful customer service, never buying again.",negative,2025-10-26
+351,Headphones,"Works as described, delivery was on time.",neutral,2025-10-04
+352,Monitor,"This product is absolutely amazing, I love it!",positive,2026-01-24
+353,Phone,"Awful customer service, never buying again.",negative,2025-11-14
+354,Phone,"Product stopped working after a week, very frustrated.",negative,2025-10-14
+355,Headphones,"Scam product, not worth a single penny.",negative,2025-10-04
+356,Laptop,"Worst purchase ever, complete waste of money.",negative,2026-05-23
+357,Headphones,"Product is okay, nothing special about it.",neutral,2025-10-15
+358,Monitor,"Terrible product, broke after one day of use.",negative,2025-12-19
+359,Laptop,"Best purchase I've made this year, works perfectly.",positive,2026-01-16
+360,Keyboard,"Meets basic expectations, nothing more.",neutral,2026-02-13
+361,Monitor,"Best purchase I've made this year, works perfectly.",positive,2026-02-24
+362,Monitor,"Meets basic expectations, nothing more.",neutral,2025-09-06
+363,Phone,"Awful customer service, never buying again.",negative,2025-07-30
+364,Headphones,"Perfect, exactly what I was looking for.",positive,2025-07-14
+365,Laptop,"Product stopped working after a week, very frustrated.",negative,2026-03-30
+366,Phone,"Excellent quality, fast delivery, highly recommend.",positive,2025-10-26
+367,Keyboard,"Poor quality, arrived damaged and unusable.",negative,2026-06-10
+368,Headphones,"Product is fine, instructions could be clearer.",neutral,2026-01-12
+369,Laptop,"Great value for money, highly satisfied.",positive,2025-08-01
+370,Keyboard,"Excellent quality, fast delivery, highly recommend.",positive,2026-01-25
+371,Monitor,"Very happy with my purchase, exceeded expectations.",positive,2025-11-16
+372,Laptop,"Fantastic product, will definitely buy again.",positive,2025-09-19
+373,Laptop,"Horrible experience, do not recommend to anyone.",negative,2026-01-31
+374,Headphones,"Broken on arrival, very poor packaging.",negative,2026-02-27
+375,Laptop,"It works fine, shipping was a bit slow.",neutral,2026-01-31
+376,Headphones,"Horrible experience, do not recommend to anyone.",negative,2026-03-23
+377,Phone,"Very disappointed, does not work as advertised.",negative,2026-03-01
+378,Headphones,"This product is absolutely amazing, I love it!",positive,2025-08-10
+379,Laptop,"Average quality, does what it says.",neutral,2026-03-19
+380,Phone,"Incredible quality, arrived quickly and well packaged.",positive,2026-01-12
+381,Monitor,"Fantastic product, will definitely buy again.",positive,2025-10-18
+382,Keyboard,"Best purchase I've made this year, works perfectly.",positive,2026-05-02
+383,Monitor,"Horrible experience, do not recommend to anyone.",negative,2025-12-17
+384,Laptop,"Very happy with my purchase, exceeded expectations.",positive,2025-12-12
+385,Keyboard,"Poor quality, arrived damaged and unusable.",negative,2026-04-14
+386,Headphones,Outstanding customer service and great product.,positive,2025-07-21
+387,Monitor,"Fantastic product, will definitely buy again.",positive,2025-09-04
+388,Laptop,"Meets basic expectations, nothing more.",neutral,2025-07-13
+389,Laptop,Outstanding customer service and great product.,positive,2026-03-19
+390,Laptop,"Acceptable quality, would consider buying again.",neutral,2025-06-23
+391,Laptop,"Scam product, not worth a single penny.",negative,2025-08-27
+392,Phone,"Fantastic product, will definitely buy again.",positive,2025-11-18
+393,Phone,"Standard product, does the job adequately.",neutral,2025-07-08
+394,Phone,"Incredible quality, arrived quickly and well packaged.",positive,2026-01-29
+395,Headphones,"Poor quality, arrived damaged and unusable.",negative,2026-05-17
+396,Laptop,"Scam product, not worth a single penny.",negative,2025-07-09
+397,Phone,"Best purchase I've made this year, works perfectly.",positive,2025-11-26
+398,Laptop,"Worst purchase ever, complete waste of money.",negative,2026-06-11
+399,Phone,"Terrible product, broke after one day of use.",negative,2025-07-01
+400,Monitor,Outstanding customer service and great product.,positive,2026-03-29
+401,Headphones,"Best purchase I've made this year, works perfectly.",positive,2026-03-26
+402,Monitor,"Great value for money, highly satisfied.",positive,2025-09-03
+403,Keyboard,"Excellent quality, fast delivery, highly recommend.",positive,2025-10-18
+404,Monitor,"Fantastic product, will definitely buy again.",positive,2025-09-19
+405,Monitor,"Horrible experience, do not recommend to anyone.",negative,2025-08-15
+406,Laptop,"Love this product, works exactly as described.",positive,2025-06-16
+407,Headphones,"Broken on arrival, very poor packaging.",negative,2025-11-27
+408,Laptop,"This product is absolutely amazing, I love it!",positive,2025-08-23
+409,Keyboard,"Works as described, delivery was on time.",neutral,2026-02-19
+410,Keyboard,"Horrible experience, do not recommend to anyone.",negative,2025-06-30
+411,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2025-08-12
+412,Phone,"Very disappointed, does not work as advertised.",negative,2026-03-01
+413,Monitor,"Love this product, works exactly as described.",positive,2025-06-16
+414,Monitor,"Completely useless, nothing like the description.",negative,2026-06-10
+415,Monitor,"Horrible experience, do not recommend to anyone.",negative,2025-10-28
+416,Laptop,"Very disappointed, does not work as advertised.",negative,2025-12-08
+417,Phone,"Product is fine, instructions could be clearer.",neutral,2026-02-06
+418,Keyboard,Outstanding customer service and great product.,positive,2025-10-31
+419,Keyboard,"Perfect, exactly what I was looking for.",positive,2025-08-18
+420,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2026-03-17
+421,Headphones,"Very happy with my purchase, exceeded expectations.",positive,2025-10-02
+422,Laptop,"Acceptable quality, would consider buying again.",neutral,2025-11-11
+423,Laptop,"Excellent quality, fast delivery, highly recommend.",positive,2025-10-07
+424,Phone,"Fantastic product, will definitely buy again.",positive,2025-11-10
+425,Monitor,"Scam product, not worth a single penny.",negative,2025-12-06
+426,Keyboard,"Very disappointed, does not work as advertised.",negative,2026-03-10
+427,Laptop,"Great value for money, highly satisfied.",positive,2026-05-10
+428,Headphones,"Standard product, does the job adequately.",neutral,2026-02-24
+429,Monitor,"Love this product, works exactly as described.",positive,2025-11-02
+430,Phone,"Perfect, exactly what I was looking for.",positive,2025-10-15
+431,Monitor,"Meets basic expectations, nothing more.",neutral,2025-11-17
+432,Monitor,"Very happy with my purchase, exceeded expectations.",positive,2026-02-08
+433,Monitor,"Great value for money, highly satisfied.",positive,2026-05-31
+434,Monitor,"Standard product, does the job adequately.",neutral,2025-10-03
+435,Laptop,"Broken on arrival, very poor packaging.",negative,2026-01-12
+436,Laptop,"Awful customer service, never buying again.",negative,2026-04-18
+437,Headphones,"Very happy with my purchase, exceeded expectations.",positive,2025-06-11
+438,Phone,"Best purchase I've made this year, works perfectly.",positive,2025-08-10
+439,Laptop,"Completely useless, nothing like the description.",negative,2025-11-22
+440,Laptop,"This product is absolutely amazing, I love it!",positive,2025-10-23
+441,Keyboard,"Poor quality, arrived damaged and unusable.",negative,2026-03-27
+442,Phone,"Fantastic product, will definitely buy again.",positive,2025-12-18
+443,Monitor,"Fantastic product, will definitely buy again.",positive,2025-08-04
+444,Phone,"Terrible product, broke after one day of use.",negative,2025-12-18
+445,Laptop,"Love this product, works exactly as described.",positive,2025-07-06
+446,Keyboard,"Awful customer service, never buying again.",negative,2025-10-27
+447,Monitor,"Horrible experience, do not recommend to anyone.",negative,2026-06-06
+448,Phone,"Very happy with my purchase, exceeded expectations.",positive,2025-08-15
+449,Headphones,"Very disappointed, does not work as advertised.",negative,2026-02-11
+450,Monitor,"Very happy with my purchase, exceeded expectations.",positive,2025-08-28
+451,Laptop,"Very happy with my purchase, exceeded expectations.",positive,2026-03-11
+452,Laptop,"Love this product, works exactly as described.",positive,2026-01-13
+453,Phone,"Very happy with my purchase, exceeded expectations.",positive,2025-09-30
+454,Headphones,"Awful customer service, never buying again.",negative,2026-05-11
+455,Keyboard,"This product is absolutely amazing, I love it!",positive,2026-04-26
+456,Phone,"Worst purchase ever, complete waste of money.",negative,2026-03-31
+457,Monitor,Outstanding customer service and great product.,positive,2026-03-15
+458,Laptop,"Product stopped working after a week, very frustrated.",negative,2026-04-23
+459,Keyboard,"This product is absolutely amazing, I love it!",positive,2025-08-01
+460,Headphones,"Excellent quality, fast delivery, highly recommend.",positive,2026-01-22
+461,Keyboard,"Scam product, not worth a single penny.",negative,2026-03-08
+462,Headphones,"Completely useless, nothing like the description.",negative,2026-01-09
+463,Headphones,"This product is absolutely amazing, I love it!",positive,2025-10-01
+464,Keyboard,"Love this product, works exactly as described.",positive,2026-06-11
+465,Laptop,"Meets basic expectations, nothing more.",neutral,2026-05-01
+466,Phone,"Excellent quality, fast delivery, highly recommend.",positive,2026-01-15
+467,Monitor,"Great value for money, highly satisfied.",positive,2026-01-24
+468,Headphones,"Very happy with my purchase, exceeded expectations.",positive,2026-03-21
+469,Laptop,"Best purchase I've made this year, works perfectly.",positive,2025-09-20
+470,Monitor,"Very disappointed, does not work as advertised.",negative,2026-01-15
+471,Headphones,"Product stopped working after a week, very frustrated.",negative,2026-04-30
+472,Phone,"Worst purchase ever, complete waste of money.",negative,2026-01-30
+473,Phone,"Very happy with my purchase, exceeded expectations.",positive,2025-12-29
+474,Laptop,"Best purchase I've made this year, works perfectly.",positive,2026-01-21
+475,Keyboard,"Perfect, exactly what I was looking for.",positive,2025-11-21
+476,Keyboard,"Scam product, not worth a single penny.",negative,2026-06-11
+477,Monitor,"Scam product, not worth a single penny.",negative,2026-04-05
+478,Phone,"Fantastic product, will definitely buy again.",positive,2025-07-12
+479,Keyboard,"Perfect, exactly what I was looking for.",positive,2026-04-30
+480,Monitor,"Awful customer service, never buying again.",negative,2025-08-16
+481,Laptop,"Incredible quality, arrived quickly and well packaged.",positive,2026-06-03
+482,Laptop,"Perfect, exactly what I was looking for.",positive,2026-04-07
+483,Laptop,"Very happy with my purchase, exceeded expectations.",positive,2025-12-07
+484,Monitor,"Very disappointed, does not work as advertised.",negative,2026-03-18
+485,Keyboard,"Completely useless, nothing like the description.",negative,2025-11-06
+486,Keyboard,"Terrible product, broke after one day of use.",negative,2026-06-05
+487,Phone,"Standard product, does the job adequately.",neutral,2026-02-28
+488,Monitor,"Perfect, exactly what I was looking for.",positive,2026-03-15
+489,Keyboard,"This product is absolutely amazing, I love it!",positive,2025-10-31
+490,Laptop,"Fantastic product, will definitely buy again.",positive,2026-03-17
+491,Laptop,"Worst purchase ever, complete waste of money.",negative,2025-07-15
+492,Keyboard,"Perfect, exactly what I was looking for.",positive,2025-11-20
+493,Phone,"Scam product, not worth a single penny.",negative,2025-09-30
+494,Keyboard,"Very happy with my purchase, exceeded expectations.",positive,2026-02-08
+495,Monitor,"Fantastic product, will definitely buy again.",positive,2026-02-24
+496,Laptop,"Fantastic product, will definitely buy again.",positive,2025-11-16
+497,Keyboard,"Incredible quality, arrived quickly and well packaged.",positive,2025-06-22
+498,Phone,"Love this product, works exactly as described.",positive,2025-12-21
+499,Phone,"Love this product, works exactly as described.",positive,2025-07-07
+500,Keyboard,"Not bad, not great, just an average product.",neutral,2025-08-08
